@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Imagen no disponible">
+  <rect width="800" height="500" fill="#0B3B24"/>
+  <g fill="none" stroke-linecap="round" stroke-width="10">
+    <path d="M-20 330 C 120 280 220 380 360 330 S 600 280 820 330" stroke="#16A34A" opacity=".55"/>
+    <path d="M-20 380 C 120 330 220 430 360 380 S 600 330 820 380" stroke="#16A34A" opacity=".35"/>
+    <path d="M-20 430 C 120 380 220 480 360 430 S 600 380 820 430" stroke="#F59E0B" opacity=".45"/>
+  </g>
+  <text x="400" y="215" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">AFRONEXIA</text>
+  <text x="400" y="258" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="20" font-weight="600" fill="#A7F3D0">Imagen no disponible</text>
+</svg>

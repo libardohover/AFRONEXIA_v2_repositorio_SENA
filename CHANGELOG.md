@@ -1,5 +1,18 @@
 # Historial de versiones
 
+## [2.1.0] – 2026-12-02
+### Agregado
+- Despliegue con Docker Compose: Nginx + React, Express y PostgreSQL 16 con pgvector (`docker-compose.yml`, `backend/Dockerfile`, `frontend/Dockerfile`, `frontend/nginx.conf`).
+- `.env.example` en la raíz; Compose no inicia si faltan `DB_PASSWORD` o `JWT_SECRET`.
+- Pruebas de navegador en celular y computador (`pruebas/e2e_navegador.py`, 38 pruebas).
+- Guía `docs/DESPLIEGUE_DOCKER.md`.
+### Mejorado (diseño, conservando la identidad visual)
+- Menú plegable en celular: la barra de navegación ya no ensancha la página (antes 917 px en una pantalla de 390 px).
+- Botones del menú de 44 px en celular, campos de 16 px (evita el zoom automático en iPhone).
+- Foco visible con teclado, respeto de «reducir movimiento» y logo accesible como botón.
+- Las fotos que no cargan muestran una ilustración de la marca en lugar del texto alternativo.
+- Botón flotante de NexIA compacto en celular para no tapar el contenido.
+
 ## [2.0.0] – 2026-11-24
 ### Agregado
 - Agente virtual **NEXIA v2**: recuperación sobre el catálogo (RAG), detección de intenciones, itinerarios con horario, memoria de conversación, proveedores OpenAI / Anthropic / modo local, calificación 👍/👎, voz (dictado y lectura).

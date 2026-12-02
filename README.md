@@ -28,6 +28,15 @@ Requisitos: [Node.js LTS](https://nodejs.org) y [PostgreSQL](https://www.postgre
 
 En Linux o macOS: cargar la base de datos como se indica abajo y ejecutar `./iniciar-linux-mac.sh`.
 
+## Despliegue con Docker (React + Express + PostgreSQL con pgvector)
+
+```
+cp .env.example .env          # completar DB_PASSWORD y JWT_SECRET (no se sube a GitHub)
+docker compose up -d --build
+```
+
+Abra http://localhost:8080. La guía completa, con la opción de URL de acceso privado, está en [`docs/DESPLIEGUE_DOCKER.md`](docs/DESPLIEGUE_DOCKER.md).
+
 ## Documentación (carpeta `docs/`)
 
 | Archivo | Contenido |

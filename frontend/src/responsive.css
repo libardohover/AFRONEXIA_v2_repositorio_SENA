@@ -1,0 +1,107 @@
+/* =========================================================
+   Ajustes de despliegue: celular, teclado y accesibilidad.
+   Conserva la identidad: verde selva #0B3B24, verde #16A34A,
+   ámbar #F59E0B y Plus Jakarta Sans.
+   ========================================================= */
+
+/* Logo como botón (accesible con teclado) sin cambiar su aspecto */
+.nav-logo-oficial {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+}
+
+/* Foco visible para quien navega con teclado */
+:focus-visible {
+  outline: 3px solid #F59E0B;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* El botón de menú solo aparece en pantallas angostas */
+.nav-menu-toggle { display: none; }
+
+/* Imagen que no cargó: se reemplaza por una ilustración de la marca */
+img.img-respaldo { object-fit: cover; background: #0B3B24; }
+
+/* Evita que tablas o textos largos ensanchen la página */
+.main-content { min-width: 0; overflow-wrap: break-word; }
+img, video, iframe { max-width: 100%; }
+
+@media (max-width: 960px) {
+  .nav-container-oficial { position: relative; padding: 8px 16px; }
+
+  .nav-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: #0B3B24;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .nav-menu-icono { display: inline-flex; flex-direction: column; gap: 4px; width: 18px; }
+  .nav-menu-icono span { display: block; height: 2px; background: currentColor; border-radius: 2px; transition: transform .2s ease, opacity .2s ease; }
+  .menu-abierto .nav-menu-icono span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .menu-abierto .nav-menu-icono span:nth-child(2) { opacity: 0; }
+  .menu-abierto .nav-menu-icono span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+  /* Menú desplegable a todo el ancho, bajo la barra */
+  .nav-links-oficial {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 8px 16px 16px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+    box-shadow: 0 12px 24px rgba(11, 59, 36, .12);
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+  .menu-abierto .nav-links-oficial { display: flex; }
+
+  .nav-links-oficial .nav-btn-oficial,
+  .nav-links-oficial .btn-ia-pill {
+    min-height: 44px;
+    font-size: 15px;
+    text-align: left;
+    padding: 10px 14px;
+  }
+  .nav-links-oficial .btn-ia-pill { border-radius: 10px; margin: 6px 0; }
+  .nav-links-oficial .user-nav-badge { align-self: flex-start; margin: 6px 0 2px; font-size: 12px; }
+}
+
+@media (max-width: 600px) {
+  .view-container { padding: 16px 14px 48px; }
+  .navbar-logo-img { height: 34px; }
+  .logo-texto { font-size: 17px; }
+  /* Botones e insumos de formulario cómodos al tacto */
+  .main-content button, .main-content input, .main-content select, .main-content textarea { min-height: 40px; }
+  .main-content input, .main-content select, .main-content textarea { font-size: 16px; } /* evita el zoom automático en iPhone */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Botón flotante de NEXIA: en celular queda como un ícono redondo a la derecha
+   para no tapar el contenido; el nombre sigue disponible para lectores de pantalla. */
+@media (max-width: 480px) {
+  .nx-flotante-wrap:not(:has(.nx-flotante)) { left: auto; right: 12px; bottom: 12px; }
+  .nx-btn-abrir { padding: 6px; border-radius: 50%; }
+  .nx-btn-abrir img { width: 44px; height: 44px; }
+  .nx-btn-texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}

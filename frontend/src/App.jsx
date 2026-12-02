@@ -16,6 +16,7 @@ import GuiaEmprendedorView from './views/GuiaEmprendedorView';
 import { guardarSesion, leerSesion } from './lib/api';
 import './App.css';
 import './extras.css';
+import './responsive.css';
 
 const PESTANAS = ['inicio', 'explorador', 'memoria', 'agenda', 'emprendimientos', 'rutas', 'experiencias', 'asistente', 'login', 'admin', 'guia-emprendedor'];
 const desdeHash = () => { const h = window.location.hash.replace('#/', ''); return PESTANAS.includes(h) ? h : 'inicio'; };

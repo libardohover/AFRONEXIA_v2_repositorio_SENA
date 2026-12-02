@@ -11,7 +11,7 @@ export default function NexiaChatbot({ onNavegar }) {
       ) : (
         <button className="nx-btn-abrir" onClick={() => setAbierto(true)} aria-label="Abrir chat con NEXIA">
           <img src="/logo_afronexia.png" alt="" onError={(e) => { e.target.style.display = 'none'; }} />
-          Habla con NEXIA
+          <span className="nx-btn-texto">Habla con NEXIA</span>
         </button>
       )}
     </div>
